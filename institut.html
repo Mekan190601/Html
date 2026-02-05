@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seýtnazar Seýdi adyndaky Türkmen döwlet mugallymçylyk inistuty</title>
+    <link rel="stylesheet" href="Institut.css">
+</head>
+<body>
+    <header>
+        <img src="Baydakgerb.png" class="left" alt="Baydak Gerb">
+        <div class="header-center">
+            <h1>Seýtnazar Seýdi adyndaky Türkmen döwlet mugallymçylyk inistuty</h1>
+        </div>
+        <img src="logo.png" class="right" alt="Logo">
+    </header>
+    <div class="img-between">
+        <img src="seydi.png" alt="surat" width="1200" height="200">
+    </div>
+    <div class="img-between">
+        <img src="çagalar esas.jpg" alt="Surat" width="1255" height="550">
+    </div>
+    <div class="toggle-button">
+        <img src="gun.png" alt="Gün" onclick="toggleDayNight('day')" class="day-night-img"> 
+        <img src="ay.png" alt="Aý" onclick="toggleDayNight('night')" class="day-night-img">
+    </div>
+    
+    <nav>
+        <div class="button-container">
+            <button class="animated-button" onclick="window.open('Sanawaçlar barada..html', '_blank')">
+             <a href="Sanawaçlar barada." target="_blank">Sanawaçlar barada.</a>
+                <span class="arrow">➔</span>
+        </div>
+        <div class="button-container">
+            <button class="animated-button" onclick="showSection('services')">
+                Sanawaçlaryň mazmun taýdan toparlara bölünişi
+                <span class="arrow">➔</span>
+            </button>
+            <div id="servicesMenu" class="dropdown-menu">
+                <a href="Tebigy we daş töwerek baradaky sanlar.html" target="_blank">Tebigat we daş-töwerek baradaky sanawaçlar</a>
+                <a href="Sanalar bilen bagly sanlar.html" target="_blank">Sanlar bilen bagly sanawaçlar</a>
+                <a href="Haýwanlar baradaky sanawaçlar.html" target="_blank">Haýwanlar baradaky sanawaçlar</a>
+                <a href="Beden agzalary baradaky sanawaçlar.html" target="_blank">Beden agzalary baradaky sanawaçlar</a>
+                <a href="Tapmaça baradaky sanawaçlar.html" target="_blank">Tapmaça häsiýetli sanawaçlar</a>
+            </div>
+        </div>
+        <div class="button-container">
+            <button class="animated-button" onclick="showSection('history')">
+                Sanawçlaryň ýaş aýratynlyklary
+                taýdan toparlara bölünişi!
+                <span class="arrow">➔</span>
+            </button>
+            <div id="historyMenu" class="dropdown-menu">
+                <a href="1,5-3,ýaşly çagalar üçin sanawaçlar.html" target="_blank">1,5-3,ýaşly çagalar üçin sanawaçlar</a>
+                <a href="3-5ýaşly çagalar üçin.html" target="_blank">3-6 ýaşly çagalar üçin sanawaçlar</a>
+                <!--<a href="5-6 ýaşly çagalar üçin.html" target="_blank">5-6 ýaşly çagalar üçin sanawaçlar</a>-->
+                <a href="6-10 ýaşly çagalar üçin.html" target="_blank">6-10 ýaşly çagalar üçin sanawaçlar</a>
+                <a href="10-12 ýaşly çagalar üçin.html" target="_blank">10-12 ýaşly çagalar üçin sanawaçlar</a>
+            </div>
+        </div>
+        <div class="button-container">
+            <button class="animated-button" onclick="showSection('students')">
+                Ýazuwly edebiýatda sanawaçlar.
+                <span class="arrow">➔</span>
+            </button>
+            <div id="studentsMenu" class="dropdown-menu">
+                <a href="Kaýum taňrygulyýew.html" target="_blank">Kaýum Taňrygulyýew</a>
+                <a href="Kasym Nurbadow.html" target="_blank">Kasym Nurbadow</a>
+                <a href="Hemra Şirow.html" target="_blank">Hemra Şirow</a>
+                <a href="Hojageldi Nurmyradow.html" target="_blank">Hojageldi Nurmyradow</a>
+            </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="img-between">
+        <img src="çekilen esasy.jpg" alt="Surat" width="1255" height="550">
+    </div>
+    <div class="img-between">
+        <img src="pol.jpg" alt="Surat" width="1255" height="350">
+    </div>
+    <!-- JavaScript -->
+    <script src="Seydi.js"></script>
+    <script src="Institut.js"></script>
+</body>
+</html>

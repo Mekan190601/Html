@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="tk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seytnazar Seydi Türkmen Döwlet Inistuty</title>
+    <link rel="stylesheet" href="Untitled-1.css"> <!-- CSS faýlyny goşmak -->
+    <script>
+        function showSection(sectionId) {
+            var sections = document.getElementsByClassName('content-section');
+            for (var i = 0; i < sections.length; i++) {
+                sections[i].style.display = 'none';
+            }
+            document.getElementById(sectionId).style.display = 'block';
+        }
+    </script>
+</head>
+<body>
+    <!-- Institutyň ady we suratlar -->
+    <header>
+        <h1>
+            Seytnazar Seydi Türkmen Döwlet Inistuty
+        </h1>
+        <div class="img-container">
+            <img src="hero.jpg" alt="Seytnazar Seydi Türkmen Döwlet Inistuty" class="header-img">
+            <img src="logo.png" alt="Institut Logo" class="header-img">
+        </div>
+    </header>
+
+    <!-- Menü Buttonlary -->
+    <nav>
+        <button onclick="showSection('about')">Institut barada</button>
+        <button onclick="showSection('image')">Surat</button>
+        <button onclick="showSection('services')">Hyzmatlar</button>
+        <button onclick="showSection('history')">Taryh</button>
+        <button onclick="showSection('students')">Studentler</button>
+        <button onclick="showSection('contact')">Habarlaşmak</button>
+    </nav>
+
+    <!-- Institut barada Bölüm -->
+    <div id="about" class="content-section">
+        <h2>Institut barada</h2>
+        <p>
+            Seytnazar Seydi adyndaky Türkmen döwlet inistuty, 1990-njy yıllarda döredilip, häzirki wagtda ylmy we tehniki ýokary bilimiň merkezi bolup durýar. Institut, häzirki zaman tehnologiýalary we ylmy-täjirçilik gatnaşyklarynyň ösdürilmegine möhüm goşant goşýar.
+        </p>
+    </div>
+
+    <!-- Institutyň suraty Bölüm -->
+    <div id="image" class="content-section">
+        <h2>Institutyň suraty</h2>
+        <div class="img-container">
+            <img src="logo.png" alt="Seytnazar Seydi Türkmen Döwlet Inistuty Logo" class="header-img">
+        </div>
+    </div>
+
+    <!-- Hyzmatlar Bölüm -->
+    <div id="services" class="content-section">
+        <h2>Hyzmatlar</h2>
+        <p>
+            Biz size birnäçe ýokary bilim hyzmatlaryny hödürleýäris, şeýle hem täze tehnologiýalar boýunça dürli kurslar.
+        </p>
+    </div>
+
+    <!-- Taryh Bölüm -->
+    <div id="history" class="content-section">
+        <h2>Institutyň taryhy</h2>
+        <p>
+            Institut 1990-njy yıllarda döredildi we ilkinji wagtlarynda tehniki ugurlarda ýokary bilim bermegiň mümkinçiliklerini açdy. Häzirki wagtda dürli ugurlarda bilim alýan talyplar bolup, Türkmenistan we dünýäde dürli ösüşlere goşant goşýarlar.
+        </p>
+    </div>
+
+    <!-- Studentler Bölüm -->
+    <div id="students" class="content-section">
+        <h2>Studentler üçin</h2>
+        <p>
+            Bizde talyplara ähli zerur bilim we üstünlik gazanmak üçin mümkinçilikler döredilýär. Studentler institutyň ylmy we amaly işlerine gatnaşyp bilýärler.
+        </p>
+    </div>
+
+    <!-- Habarlaşmak Bölüm -->
+    <div id="contact" class="content-section">
+        <h2>Habarlaşmak</h2>
+        <p>
+            Biz bilen habarlaşmak üçin şu nomerler we email arkaly ulgamy ulanyp bilersiňiz: info@seytnazarseydi.tm
+        </p>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="Seydi.js"></script> <!-- JavaScript faýlyny goşmak -->
+</body>
+</html>

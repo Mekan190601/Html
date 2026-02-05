@@ -1,0 +1,83 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #e0f7ff; /* Asman reňk */
+    transition: background-color 0.5s, color 0.5s;
+}
+header {
+    background-color: #1aee21; /* Başlygyň fon reňki ýaşyl */
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    position: relative;
+}
+header img {
+    width: 200px;
+    height: 150px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation: fadeIn 1.5s ease-in-out;
+}
+.header-center {
+    flex-grow: 1;
+    text-align: center;
+    animation: slideDown 1s ease-in-out;
+}
+.header-center h1 {
+    margin: 0;
+    flex-grow: 1;
+    text-align: center;
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes slideDown {
+    0% {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+P{
+    font-size:18px;
+    margin-left:100px;
+    margin-right:0;
+
+}
+.P1{
+    font-size:18px;
+    margin-left:100px;
+    margin-right:0px;
+}
+.img-between {
+    margin: 20px; /* Suratlaryň arasyndaky aralyk we ortalaşdyrma */
+    display: flex;
+    justify-content: center;
+    animation: fadeIn 2s ease-in-out; /* Animasiýa goşuldy */
+}
+
+.plus{
+    margin: 45px;
+    font-size: 20px;
+}
+/*.container{
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: auto;
+}*/

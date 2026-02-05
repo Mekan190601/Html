@@ -1,0 +1,178 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.5s, color 0.5s;
+    background-color: #87CEEB;
+}
+
+header {
+    background-color: #4CAF50; /* Başlygyň fon reňki ýaşyl */
+    color: #87CEEe;
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header img {
+    width: 200px;
+    height: 150px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.header-center {
+    flex-grow: 1;
+    text-align: center;
+}
+
+.header-center h1 {
+    margin: 0;
+}
+
+.left,
+.right {
+    flex-basis: 100px; /* Suratlar bilen ýazgyny deňlemek üçin suratlaryň ini */
+}
+
+.img-between {
+    margin: 20px; /* Suratlaryň arasyndaky aralyk we ortalaşdyrma */
+    display: flex;
+    justify-content: center;
+    animation: fadeIn 2s ease-in-out; /* Animasiýa goşuldy */
+}
+
+.img-between img {
+    /*width: 1250px;*/
+   /* height: 350px;*/
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out; /* Animasiýa üçin üýtgeşiklik */
+    margin: 0px 0; /* Suratlaryň arasynda diklemesine boşluk goşuldy */
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Fade-in animasiýa */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+button {
+    padding: 12px 24px;
+    background-color: #4CAF50; /* Button reňki ýaşyl */
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: transform 0.2s ease-in-out, background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #4CAF50; /* Hover wagtynda buttonyň reňki biraz garaşylýar */
+    transform: scale(1,2); /* Hover-de buttonyň ölçegini biraz uly edýarys */
+}
+
+button:active {
+    transform: scale(2); /* Button basylanda ölçegini dikeltmek */
+}
+.toggle-button {
+    position: fixed; /* Suratlaryň bir ýerinde durmagyny üpjün edýär */
+    bottom: 20px; /* Ekranyň ýokarsyndan 20 piksel aralyk */
+    right: 20px; /* Ortalaşdyrmak üçin 50% */
+    transform: translateX(-50%); /* Elementiňyzy doly ortalaşdyrmak üçin */
+    display: flex; /* Flexbox ulanyp suratlaryň tertibiniň sähelçe çemlenmegi */
+    gap: 10px; /* Suratlaryň arasyndaky aralyk */
+    z-index: 999; /* Başga elementleriň üstünde bolmagy üçin */
+}
+
+.toggle-button img {
+    width: 40px; /* Suratlaryň ini */
+    height: 40px; /* Suratlaryň beýikligi */
+    cursor: pointer; /* Görkezgiç işaretçisini el şekilli edýar */
+}
+
+
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    background-color: #87CEEB; /* Asman reňki */
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    padding: 12px 24px;
+    z-index: 1;
+    border-radius: 10px; /* Çala aýlaw */
+    margin-top: 10px;
+    animation: fadein 0.2s ease-in-out; /* Animasiýanyň täsirini peseltmek üçin üýtgetme */
+}
+
+.dropdown-menu a {
+    color: black;
+    padding: 8px 16px;
+    text-decoration: none;
+    display: block;
+    border-radius: 5px; /* Çala aýlaw */
+}
+
+.dropdown-menu a:hover {
+    background-color: #ffffff; /* Ak reňk*/
+}
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    background-color: #cddf71;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    padding: 12px 24px;
+    z-index: 1;
+    border-radius: 10px;
+    margin-top: 10px;
+    animation: fadein 0.1s ease-in-out;
+}
+
+.dropdown-menu a {
+    color: black;
+    padding: 8px 16px;
+    text-decoration: none;
+    display: block;
+    border-radius: 5px;
+}
+
+.dropdown-menu a:hover {
+    background-color: #87CEEe;
+    width: 100%;
+}
+
+.button-container:hover .dropdown-menu {
+    display: block;
+}
+
+@keyframes fadein {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.button-container {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 10px; /* Buttonlaryň aşagynda boşluk goşuldy */
+}
